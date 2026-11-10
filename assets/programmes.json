@@ -1,0 +1,62 @@
+[
+  {
+    "id": "puppy-training",
+    "name": "Puppy Training",
+    "category": "puppy",
+    "description": "Build positive early routines, name response, recall foundations, calm handling and confidence at home.",
+    "duration": "4 weeks · one guided session each week",
+    "audience": "Puppies and their people, subject to age and veterinary guidance.",
+    "basePrice": 1200,
+    "skills": ["Name response and attention", "Toilet and rest routines", "Gentle handling", "Reward-based first cues"],
+    "image": "assets/images/puppy-care.jpg",
+    "imageAlt": "Golden puppy sitting attentively outdoors"
+  },
+  {
+    "id": "basic-obedience",
+    "name": "Basic Obedience",
+    "category": "obedience",
+    "description": "Practise useful everyday cues and calm lead skills using clear, reward-based training.",
+    "duration": "6 weeks · one guided session each week",
+    "audience": "Dogs ready to practise foundation skills with their owner.",
+    "basePrice": 1800,
+    "skills": ["Sit, down and stay", "Recall foundations", "Loose-leash walking", "Calm greetings"],
+    "image": "assets/images/founder-care.jpg",
+    "imageAlt": "Beagle looking toward the camera in a green outdoor setting"
+  },
+  {
+    "id": "advanced-obedience",
+    "name": "Advanced Obedience",
+    "category": "obedience",
+    "description": "Strengthen existing skills around everyday distractions and build more reliable communication.",
+    "duration": "8 weeks · one guided session each week",
+    "audience": "Dogs with basic cues who are ready for more challenging practice.",
+    "basePrice": 2400,
+    "skills": ["Reliable recall practice", "Distance and duration", "Distraction management", "Handler communication"],
+    "image": "assets/images/dog-friends.jpg",
+    "imageAlt": "Two dogs running together along a path"
+  },
+  {
+    "id": "behavioural-training",
+    "name": "Behavioural Training",
+    "category": "behaviour",
+    "description": "Begin with an individual conversation and assessment to explore behaviour concerns and supportive next steps.",
+    "duration": "4 weeks for initial assessment and plan; follow-ups by agreement",
+    "audience": "Owners seeking support with a specific behaviour concern.",
+    "basePrice": 650,
+    "skills": ["Understand context and triggers", "Plan management and safety", "Set achievable learning goals", "Know when to seek specialist help"],
+    "image": "assets/images/founder-care.jpg",
+    "imageAlt": "Beagle looking toward the camera in a green outdoor setting"
+  },
+  {
+    "id": "dog-socialisation",
+    "name": "Dog Socialisation",
+    "category": "socialisation",
+    "description": "Explore calm, structured exposure to people, places and other dogs at a pace that supports confidence.",
+    "duration": "4 weeks · one guided session each week",
+    "audience": "Puppies and dogs who benefit from supported positive experiences.",
+    "basePrice": 1400,
+    "skills": ["Read canine body language", "Create safe introductions", "Practise calm observation", "Build confidence gradually"],
+    "image": "assets/images/dog-friends.jpg",
+    "imageAlt": "Two dogs sharing a positive outdoor experience"
+  }
+]

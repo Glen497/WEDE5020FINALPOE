@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Pawsitive Pet Academy paw print</title>
+  <rect width="64" height="64" rx="16" fill="#234b35"/>
+  <g fill="#f8f5ec">
+    <ellipse cx="17" cy="21" rx="6" ry="8" transform="rotate(-24 17 21)"/>
+    <ellipse cx="30" cy="15" rx="6" ry="8" transform="rotate(-8 30 15)"/>
+    <ellipse cx="44" cy="19" rx="6" ry="8" transform="rotate(18 44 19)"/>
+    <ellipse cx="52" cy="30" rx="5" ry="7" transform="rotate(35 52 30)"/>
+    <path d="M32 29c-8 0-19 12-17 20 1 4 5 5 10 3 4-2 9-2 13 0 5 2 9 1 10-3 2-8-8-20-16-20z"/>
+  </g>
+</svg>

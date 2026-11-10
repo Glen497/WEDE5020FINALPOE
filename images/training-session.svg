@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title description">
+  <title id="title">Trainer practising a positive cue with a dog</title>
+  <desc id="description">A friendly illustration of a trainer offering a reward to a seated dog.</desc>
+  <rect width="640" height="440" rx="26" fill="#f8f5ec"/>
+  <circle cx="540" cy="90" r="44" fill="#e8ddc8"/>
+  <path d="M66 353c52-25 98-30 143-14 40 14 67 15 110-2 42-16 108-14 171 8 31 11 56 13 84 1v54H66z" fill="#dfe9db"/>
+  <path d="M168 194c-4-46 22-78 66-80 42-2 70 28 69 75l-4 44-130 1z" fill="#142d20"/>
+  <path d="M180 190c4-37 23-61 55-62 35-1 55 27 53 65l-4 53-103-2z" fill="#d99a52"/>
+  <path d="M164 213c5-22 26-36 53-36h44c33 0 55 18 59 45l13 109H148z" fill="#234b35"/>
+  <path d="M171 226c-23 23-42 45-60 62l-24-15c19-43 43-74 72-92z" fill="#e5a56d"/>
+  <path d="M87 274l-29-18c-8-5-17 2-13 11l19 37c5 9 18 11 24 3l14-17z" fill="#e5a56d"/>
+  <path d="M275 223c24-10 48-17 71-23 14-4 25 8 18 20l-27 39-48 18z" fill="#e5a56d"/>
+  <path d="M335 222l24-12 18 9-12 19-25 5z" fill="#d99a52"/>
+  <circle cx="223" cy="146" r="5" fill="#142d20"/>
+  <path d="M221 166c9 7 19 7 28 0" fill="none" stroke="#142d20" stroke-linecap="round" stroke-width="4"/>
+  <path d="M153 332h66l-8 43h-70zm115 0h60l27 43h-74z" fill="#142d20"/>
+  <path d="M124 375h89m58 0h83" stroke="#142d20" stroke-linecap="round" stroke-width="11"/>
+  <path d="M377 277c13-34 46-54 88-49 37 4 57 30 55 64l-4 38c-3 29-29 47-61 46l-80-4c-29-1-45-21-38-48z" fill="#e8ddc8"/>
+  <path d="M402 284c-4-26-27-43-44-31-15 10-13 33 4 53m132-35c14-27 38-28 47-12 8 14 2 34-18 50" fill="#caa878"/>
+  <path d="M450 256c12-24 34-35 56-23 21 11 25 37 17 61l-11 38-82-9z" fill="#f2e7d2"/>
+  <ellipse cx="474" cy="281" rx="4" ry="5" fill="#142d20"/>
+  <ellipse cx="515" cy="284" rx="4" ry="5" fill="#142d20"/>
+  <path d="M488 298c8 5 15 5 22 0" fill="none" stroke="#142d20" stroke-linecap="round" stroke-width="3"/>
+  <path d="M405 344l-8 36h25l18-32m51 5 9 29h25l-2-36" fill="#caa878"/>
+  <path d="M389 379h36m63 2h41" stroke="#142d20" stroke-linecap="round" stroke-width="9"/>
+  <path d="M430 330c14 8 28 12 45 12 15 0 29-3 42-10" fill="none" stroke="#234b35" stroke-width="9"/>
+  <circle cx="452" cy="341" r="6" fill="#d99a52"/>
+  <path d="M365 216c-2-22 9-37 23-45" fill="none" stroke="#d99a52" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="366" cy="212" r="7" fill="#d99a52"/>
+  <path d="M122 171c8-20 21-33 38-40m384 58 20-20m-7 44 31-4" fill="none" stroke="#789679" stroke-linecap="round" stroke-width="5"/>
+</svg>
