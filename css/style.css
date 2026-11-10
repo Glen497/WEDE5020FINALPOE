@@ -281,6 +281,9 @@ h1 em, h2 em { color: #789679; font-weight: 400; }
 .map-placeholder > span { font-size: 27px; }
 .map-placeholder h3 { margin: 4px 0; font: 22px var(--serif); }
 .map-placeholder p { margin: 0; color: var(--muted); font-size: 11px; }
+.map-frame { width: min(1120px, calc(100% - 56px)); margin-inline: auto; }
+.map-frame iframe { width: 100%; height: 300px; display: block; border: 0; border-radius: 7px; background: var(--sage); }
+.map-frame > p { margin: 8px 0 0; color: var(--muted); font-size: 10px; }
 
 .faq-layout { display: grid; grid-template-columns: .65fr 1.35fr; gap: 65px; }
 .faq-layout > div:first-child { align-self: start; position: sticky; top: 110px; }
@@ -373,6 +376,8 @@ h1 em, h2 em { color: #789679; font-weight: 400; }
   .form-submit { align-items: flex-start; flex-direction: column; }
   .contact-layout { gap: 28px; }
   .map-placeholder { width: calc(100% - 38px); min-height: 200px; }
+  .map-frame { width: calc(100% - 38px); }
+  .map-frame iframe { height: 240px; }
   .faq-layout > div:first-child { position: static; }
   .faq-item summary { font-size: 17px; }
   .programme-dialog, .lightbox { padding: 22px; }

@@ -51,6 +51,7 @@ Run the site through Visual Studio Code Live Server so `assets/programmes.json` 
 
 | Date and browser | Test area | Result and notes |
 |---|---|---|
+| 11 Nov 2026 · content review | Fictional demonstration details | Confirmed sample address, `.example` email, inactive phone, operating hours, trainer profiles/credentials, programme rates, booking/payment examples and home quotes are explicitly identified as fictional. Confirmed no client approval, real VAT status or real booking/payment function is claimed. |
 | 10 Nov 2026 · integrated browser | Page rendering and programme data | Opened all seven pages individually; five programme records populated from JSON in the browser. |
 | 10 Nov 2026 · integrated browser | Programme images | All five programme-card images loaded successfully and reported non-zero natural image widths. |
 | 10 Nov 2026 · integrated browser | Mobile, search and modal | At 375 px, the programmes page had no horizontal overflow; the mobile menu and More dropdown opened. Searching “recall” showed 3 results, the puppy filter showed 1, and the programme detail dialog opened. |
